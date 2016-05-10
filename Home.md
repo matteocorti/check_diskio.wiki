@@ -2,7 +2,8 @@
 
 `check_diskio` is a simple Nagios plugin to monitor disk I/O on Linux systems.
 
-see the [INSTALL](https://github.com/matteocorti/nagios_plugins/blob/master/check_diskio/INSTALL) file for installation instructions
+see the [INSTALL]
+(https://github.com/matteocorti/check_diskio/blob/master/INSTALL) file for installation instructions
 
 ## Usage
     
